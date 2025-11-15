@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="img/icon.jpg">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Script -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- TOP BAR -->
+    <header class="header">
+        <div class="container">
+
+            <div class="left-group">
+                <div class="btn-menu">
+                    <label for="btn-menu">☰</label>
+                </div>
+
+                <div class="logo">
+                    <h1>Gallery</h1>
+                </div>
+            </div>
+
+            <nav class="menu">
+                <a href="#">Home</a>
+                <a href="#">Blog</a>
+                <a href="#">Gallery</a>
+                <a href="#">Contact</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- This MUST be here -->
+    <input type="checkbox" id="btn-menu">
+
+    <!-- OVERLAY -->
+    <div class="overlay"></div>
+
+    <!-- SIDE MENU -->
+    <div class="side-menu-container">
+        <div class="side-menu">
+            <nav>
+                <a href="#">Portfolio</a>
+                <a href="#">Services</a>
+                <a href="#">Subscribe</a>
+                <a href="#">Facebook</a>
+                <a href="#">YouTube</a>
+                <a href="#">Instagram</a>
+            </nav>
+
+            <label for="btn-menu" class="close-btn">✖️</label>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main-content">
+
+        <div class="gallery">
+
+            <div class="img-container"><img src="img/img_1.png" alt=""></div>
+            <div class="img-container"><img src="img/img_2.png" alt=""></div>
+            <div class="img-container"><img src="img/img_3.png" alt=""></div>
+
+            <div class="img-container"><img src="img/img_4.png" alt=""></div>
+            <div class="img-container"><img src="img/img_5.png" alt=""></div>
+            <div class="img-container"><img src="img/img_6.png" alt=""></div>
+
+            <div class="img-container"><img src="img/img_7.png" alt=""></div>
+            <div class="img-container"><img src="img/img_8.png" alt=""></div>
+            <div class="img-container"><img src="img/img_9.png" alt=""></div>
+
+        </div>
+
+        <!-- MODAL -->
+        <div id="modal" class="modal">
+            <span id="closeBtn">&times;</span>
+            <img id="modalImg">
+        </div>
+
+    </div>
+
+</body>
+
+</html>
